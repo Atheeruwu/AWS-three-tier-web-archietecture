@@ -14,6 +14,11 @@ In this architecture, a public-facing Application Load Balancer forwards client 
 
 # Creating 3 Tier Architecture & Integrating Other AWS Resources
 
+
+
+## Video on working on it
+https://1drv.ms/v/c/d47d8d5cdbeaad35/IQBWSbLePOndSpunlVue2HrsARyJPNCs07r3p2o1Gpjl7ZY?e=el1v6A
+
 ## Step 1: Download Code from GitHub in Your Local System
 
 ## Step 2: Create Two S3 Buckets
